@@ -1,0 +1,5 @@
+{
+  "name": "SmartStudy AI",
+  "description": "An intelligent education platform that transforms lecture videos, PDFs, and images into SmartNotes, MindMaps, Quizzes, and personalized Study Plans using Gemini 2.5.",
+  "requestFramePermissions": []
+}
